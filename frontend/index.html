@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Erasmus NGO Platform</title>
+</head>
+
+<body>
+
+    <h1>Erasmus NGO Semantic Platform</h1>
+
+    <hr>
+
+    <h2>AI Assistant (Ollama + LLM)</h2>
+    <input type="text" id="userInput" placeholder='"Show me NGOs from Romania"' size="60" />
+    <button onclick="askAssistant()">Ask Assistant</button>
+    <div id="result"></div>
+<p><strong>Example requests:</strong></p>
+<ul>
+  <li>show ngos from romania</li>
+  <li>show projects about Sustainability</li>
+  <li>show semantic rdf projects from Spain</li>
+</ul>
+    <hr>
+
+    <h2>Organisations by Country (JSON-Server) - Read</h2>
+    <input type="text" id="filterCountry" placeholder="Country (Romania)" />
+    <button onclick="readOrganisationsByCountry()">Search</button>
+    <div id="resultOrgs"></div>
+
+    <hr>
+
+    <h2>Add Coordinator (JSON-Server) - Write</h2>
+    <label>Organisation: <select id="coordOrg"></select></label><br><br>
+    <input type="text" id="coordName" placeholder="Coordinator name" /><br><br>
+    <input type="text" id="coordRole" placeholder="Role (e.g. Project Manager)" /><br><br>
+    <input type="email" id="coordEmail" placeholder="Email" /><br><br>
+    <button onclick="addCoordinator()">Add Coordinator</button>
+    <div id="resultAddCoord"></div>
+
+    <hr>
+
+    <h2>Projects by Topic (GraphQL) - Read</h2>
+    <input type="text" id="filterTopic" placeholder="Topic (Sustainability)" />
+    <button onclick="readProjectsByTopic()">Search</button>
+    <div id="resultProjects"></div>
+
+    <hr>
+
+    <h2>Add Participant (GraphQL) - Write</h2>
+    <input type="text" id="partName" placeholder="Participant name" /><br><br>
+    <input type="text" id="partCountry" placeholder="Country" /><br><br>
+    <input type="text" id="partProjectId" placeholder="Project ID (e.g. p1)" /><br><br>
+    <button onclick="addParticipant()">Add Participant</button>
+    <div id="resultAddPart"></div>
+
+    <hr>
+
+    <h2>Semantic Projects by Country (RDF4J) - Read</h2>
+    <input type="text" id="rdfCountry" placeholder="Country (Romania)" />
+    <button onclick="readSemanticProjects()">Search</button>
+    <div id="resultSemantic"></div>
+
+    <hr>
+
+    <h2>Add Semantic Project (RDF4J) - Write</h2>
+    <label>Organisation: <select id="projectOrg"></select></label><br><br>
+    <input type="text" id="projectName" placeholder="Project name" /><br><br>
+    <input type="text" id="projectTopic" placeholder="Topic" /><br><br>
+    <input type="date" id="projectDate" /><br><br>
+    <input type="text" id="projectLocation" placeholder="Location (e.g. Bucharest, Romania)" /><br><br>
+    <button onclick="addSemanticProject()">Add Project</button>
+    <div id="resultAddProject"></div>
+
+    <hr>
+
+    <h2>All Organisations and Coordinators</h2>
+    <button onclick="loadOrganisationCoordinators()">Load</button>
+    <div id="coordinatorsTable"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,201 @@
+@prefix schema: <https://schema.org/> .
+@prefix ex: <http://example.org/erasmus/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:org1 a schema:Organization ;
+  schema:name "Youth Bridges Europe" ;
+  schema:addressCountry "Romania" ;
+  schema:addressLocality "Cluj-Napoca" ;
+  schema:url <https://youthbridges.example.org> .
+
+ex:org2 a schema:Organization ;
+  schema:name "EuroAct Network" ;
+  schema:addressCountry "Spain" ;
+  schema:addressLocality "Valencia" ;
+  schema:url <https://euroact.example.org> .
+
+ex:org3 a schema:Organization ;
+  schema:name "Nordic Youth Lab" ;
+  schema:addressCountry "Sweden" ;
+  schema:addressLocality "Stockholm" ;
+  schema:url <https://nordicyouthlab.example.org> .
+
+ex:org4 a schema:Organization ;
+  schema:name "Green Future Association" ;
+  schema:addressCountry "Germany" ;
+  schema:addressLocality "Berlin" ;
+  schema:url <https://greenfuture.example.org> .
+
+ex:org5 a schema:Organization ;
+  schema:name "Mediterranean Volunteers" ;
+  schema:addressCountry "Italy" ;
+  schema:addressLocality "Rome" ;
+  schema:url <https://medvolunteers.example.org> .
+
+ex:org6 a schema:Organization ;
+  schema:name "Youth Innovation Hub" ;
+  schema:addressCountry "Poland" ;
+  schema:addressLocality "Warsaw" ;
+  schema:url <https://youthinnovation.example.org> .
+
+ex:org7 a schema:Organization ;
+  schema:name "Inclusion for All" ;
+  schema:addressCountry "France" ;
+  schema:addressLocality "Lyon" ;
+  schema:url <https://inclusionforall.example.org> .
+
+ex:org8 a schema:Organization ;
+  schema:name "Future Skills Europe" ;
+  schema:addressCountry "Netherlands" ;
+  schema:addressLocality "Amsterdam" ;
+  schema:url <https://futureskills.example.org> .
+
+ex:org9 a schema:Organization ;
+  schema:name "Creative Youth Romania" ;
+  schema:addressCountry "Romania" ;
+  schema:addressLocality "Bucharest" ;
+  schema:url <https://creativeyouth.example.org> .
+
+ex:org10 a schema:Organization ;
+  schema:name "Active Citizens Cluj" ;
+  schema:addressCountry "Romania" ;
+  schema:addressLocality "Cluj-Napoca" ;
+  schema:url <https://activecitizens.example.org> .
+
+ex:org11 a schema:Organization ;
+  schema:name "Berlin Youth Forum" ;
+  schema:addressCountry "Germany" ;
+  schema:addressLocality "Hamburg" ;
+  schema:url <https://berlinyouthforum.example.org> .
+
+ex:org12 a schema:Organization ;
+  schema:name "Iberian Youth Network" ;
+  schema:addressCountry "Spain" ;
+  schema:addressLocality "Madrid" ;
+  schema:url <https://iberianyouth.example.org> .
+
+ex:project1 a schema:Event ;
+  schema:name "Green Mobility Youth Exchange" ;
+  schema:about "Sustainability" ;
+  schema:startDate "2026-07-10"^^xsd:date ;
+  schema:location "Portugal" ;
+  schema:organizer ex:org1 .
+
+ex:project2 a schema:Event ;
+  schema:name "Digital Inclusion Training" ;
+  schema:about "Digital Skills" ;
+  schema:startDate "2026-08-15"^^xsd:date ;
+  schema:location "Germany" ;
+  schema:organizer ex:org2 .
+
+ex:project3 a schema:Event ;
+  schema:name "Youth Democracy Forum" ;
+  schema:about "Youth Participation" ;
+  schema:startDate "2026-09-05"^^xsd:date ;
+  schema:location "Sweden" ;
+  schema:organizer ex:org3 .
+
+ex:project4 a schema:Event ;
+  schema:name "Climate Action Camp" ;
+  schema:about "Environment" ;
+  schema:startDate "2026-06-20"^^xsd:date ;
+  schema:location "Italy" ;
+  schema:organizer ex:org4 .
+
+ex:project5 a schema:Event ;
+  schema:name "Women in Leadership" ;
+  schema:about "Social Inclusion" ;
+  schema:startDate "2026-10-01"^^xsd:date ;
+  schema:location "France" ;
+  schema:organizer ex:org7 .
+
+ex:project6 a schema:Event ;
+  schema:name "Future Entrepreneurs Lab" ;
+  schema:about "Entrepreneurship" ;
+  schema:startDate "2026-11-12"^^xsd:date ;
+  schema:location "Poland" ;
+  schema:organizer ex:org6 .
+
+ex:project7 a schema:Event ;
+  schema:name "AI for Youth Work" ;
+  schema:about "Artificial Intelligence" ;
+  schema:startDate "2026-09-18"^^xsd:date ;
+  schema:location "Netherlands" ;
+  schema:organizer ex:org8 .
+
+ex:project8 a schema:Event ;
+  schema:name "European Volunteers Summit" ;
+  schema:about "Volunteering" ;
+  schema:startDate "2026-07-25"^^xsd:date ;
+  schema:location "Spain" ;
+  schema:organizer ex:org5 .
+
+ex:project9 a schema:Event ;
+  schema:name "Youth Climate Summit" ;
+  schema:about "Environment" ;
+  schema:startDate "2026-10-15"^^xsd:date ;
+  schema:location "Romania" ;
+  schema:organizer ex:org1 .
+
+ex:project10 a schema:Event ;
+  schema:name "Erasmus Alumni Network" ;
+  schema:about "Youth Mobility" ;
+  schema:startDate "2026-11-20"^^xsd:date ;
+  schema:location "Romania" ;
+  schema:organizer ex:org1 .
+
+ex:project11 a schema:Event ;
+  schema:name "Digital Rights Workshop" ;
+  schema:about "Digital Skills" ;
+  schema:startDate "2026-09-30"^^xsd:date ;
+  schema:location "Germany" ;
+  schema:organizer ex:org4 .
+
+ex:project12 a schema:Event ;
+  schema:name "Intercultural Dialogue Camp" ;
+  schema:about "Cultural Exchange" ;
+  schema:startDate "2026-08-01"^^xsd:date ;
+  schema:location "Romania" ;
+  schema:organizer ex:org9 .
+
+ex:project13 a schema:Event ;
+  schema:name "Civic Engagement Bootcamp" ;
+  schema:about "Youth Participation" ;
+  schema:startDate "2026-09-12"^^xsd:date ;
+  schema:location "Romania" ;
+  schema:organizer ex:org10 .
+
+ex:project14 a schema:Event ;
+  schema:name "Green Tech Innovation Lab" ;
+  schema:about "Sustainability" ;
+  schema:startDate "2026-10-05"^^xsd:date ;
+  schema:location "Germany" ;
+  schema:organizer ex:org11 .
+
+ex:project15 a schema:Event ;
+  schema:name "Youth Entrepreneurship Summit" ;
+  schema:about "Entrepreneurship" ;
+  schema:startDate "2026-11-01"^^xsd:date ;
+  schema:location "Germany" ;
+  schema:organizer ex:org11 .
+
+ex:project16 a schema:Event ;
+  schema:name "Digital Futures Workshop" ;
+  schema:about "Digital Skills" ;
+  schema:startDate "2026-07-20"^^xsd:date ;
+  schema:location "Spain" ;
+  schema:organizer ex:org12 .
+
+ex:project17 a schema:Event ;
+  schema:name "Mediterranean Youth Forum" ;
+  schema:about "Youth Participation" ;
+  schema:startDate "2026-08-25"^^xsd:date ;
+  schema:location "Spain" ;
+  schema:organizer ex:org12 .
+
+ex:project18 a schema:Event ;
+  schema:name "Social Innovation Camp" ;
+  schema:about "Social Inclusion" ;
+  schema:startDate "2026-09-15"^^xsd:date ;
+  schema:location "Spain" ;
+  schema:organizer ex:org2 .

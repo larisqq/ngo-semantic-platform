@@ -1,0 +1,110 @@
+{
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Green Mobility Youth Exchange",
+      "topic": "Sustainability",
+      "country": "Portugal",
+      "startDate": "2026-07-10"
+    },
+    {
+      "id": "p2",
+      "title": "Digital Inclusion Training",
+      "topic": "Digital Skills",
+      "country": "Germany",
+      "startDate": "2026-08-15"
+    },
+    {
+      "id": "p3",
+      "title": "Youth Democracy Forum",
+      "topic": "Youth Participation",
+      "country": "Sweden",
+      "startDate": "2026-09-05"
+    },
+    {
+      "id": "p4",
+      "title": "Climate Action Camp",
+      "topic": "Environment",
+      "country": "Italy",
+      "startDate": "2026-06-20"
+    },
+    {
+      "id": "p5",
+      "title": "Women in Leadership",
+      "topic": "Social Inclusion",
+      "country": "France",
+      "startDate": "2026-10-01"
+    },
+    {
+      "id": "p6",
+      "title": "Future Entrepreneurs Lab",
+      "topic": "Entrepreneurship",
+      "country": "Poland",
+      "startDate": "2026-11-12"
+    },
+    {
+      "id": "p7",
+      "title": "AI for Youth Work",
+      "topic": "Artificial Intelligence",
+      "country": "Netherlands",
+      "startDate": "2026-09-18"
+    },
+    {
+      "id": "p8",
+      "title": "European Volunteers Summit",
+      "topic": "Volunteering",
+      "country": "Spain",
+      "startDate": "2026-07-25"
+    }
+  ],
+  "participants": [
+    {
+      "id": "pt1",
+      "projectId": "p1",
+      "name": "Andrei Pop",
+      "country": "Romania"
+    },
+    {
+      "id": "pt2",
+      "projectId": "p1",
+      "name": "Maria Novak",
+      "country": "Poland"
+    },
+    {
+      "id": "pt3",
+      "projectId": "p2",
+      "name": "Carlos Diaz",
+      "country": "Spain"
+    },
+    {
+      "id": "pt4",
+      "projectId": "p3",
+      "name": "Emma Larsson",
+      "country": "Sweden"
+    },
+    {
+      "id": "pt5",
+      "projectId": "p4",
+      "name": "Luca Bianchi",
+      "country": "Italy"
+    },
+    {
+      "id": "pt6",
+      "projectId": "p5",
+      "name": "Claire Martin",
+      "country": "France"
+    },
+    {
+      "id": "pt7",
+      "projectId": "p6",
+      "name": "Piotr Nowak",
+      "country": "Poland"
+    },
+    {
+      "id": "pt8",
+      "projectId": "p7",
+      "name": "Sanne de Vries",
+      "country": "Netherlands"
+    }
+  ]
+}

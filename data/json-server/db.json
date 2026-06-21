@@ -1,0 +1,177 @@
+{
+  "organisations": [
+    {
+      "id": "org1",
+      "name": "Youth Bridges Europe",
+      "country": "Romania",
+      "city": "Cluj-Napoca",
+      "website": "https://youthbridges.example.org",
+      "focusArea": "Sustainability"
+    },
+    {
+      "id": "org2",
+      "name": "EuroAct Network",
+      "country": "Spain",
+      "city": "Valencia",
+      "website": "https://euroact.example.org",
+      "focusArea": "Digital Inclusion"
+    },
+    {
+      "id": "org3",
+      "name": "Nordic Youth Lab",
+      "country": "Sweden",
+      "city": "Stockholm",
+      "website": "https://nordicyouthlab.example.org",
+      "focusArea": "Youth Participation"
+    },
+    {
+      "id": "org4",
+      "name": "Green Future Association",
+      "country": "Germany",
+      "city": "Berlin",
+      "website": "https://greenfuture.example.org",
+      "focusArea": "Environment"
+    },
+    {
+      "id": "org5",
+      "name": "Mediterranean Volunteers",
+      "country": "Italy",
+      "city": "Rome",
+      "website": "https://medvolunteers.example.org",
+      "focusArea": "Volunteering"
+    },
+    {
+      "id": "org6",
+      "name": "Youth Innovation Hub",
+      "country": "Poland",
+      "city": "Warsaw",
+      "website": "https://youthinnovation.example.org",
+      "focusArea": "Entrepreneurship"
+    },
+    {
+      "id": "org7",
+      "name": "Inclusion for All",
+      "country": "France",
+      "city": "Lyon",
+      "website": "https://inclusionforall.example.org",
+      "focusArea": "Social Inclusion"
+    },
+    {
+      "id": "org8",
+      "name": "Future Skills Europe",
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "website": "https://futureskills.example.org",
+      "focusArea": "Digital Skills"
+    },
+    {
+      "id": "org9",
+      "name": "Creative Youth Romania",
+      "country": "Romania",
+      "city": "Bucharest",
+      "website": "https://creativeyouth.example.org",
+      "focusArea": "Cultural Exchange"
+    },
+    {
+      "id": "org10",
+      "name": "Active Citizens Cluj",
+      "country": "Romania",
+      "city": "Cluj-Napoca",
+      "website": "https://activecitizens.example.org",
+      "focusArea": "Civic Participation"
+    }
+  ],
+  "coordinators": [
+    {
+      "id": "coord1",
+      "organisationId": "org1",
+      "name": "Ana Popescu",
+      "role": "Project Coordinator",
+      "email": "ana@youthbridges.example.org"
+    },
+    {
+      "id": "coord2",
+      "organisationId": "org1",
+      "name": "Maria Ionescu",
+      "role": "Volunteer Manager",
+      "email": "maria@youthbridges.example.org"
+    },
+    {
+      "id": "coord3",
+      "organisationId": "org2",
+      "name": "Carlos Ruiz",
+      "role": "International Coordinator",
+      "email": "carlos@euroact.example.org"
+    },
+    {
+      "id": "coord4",
+      "organisationId": "org3",
+      "name": "Elsa Lind",
+      "role": "Youth Worker",
+      "email": "elsa@nordicyouthlab.example.org"
+    },
+    {
+      "id": "coord5",
+      "organisationId": "org4",
+      "name": "Lukas Weber",
+      "role": "Environmental Projects Manager",
+      "email": "lukas@greenfuture.example.org"
+    },
+    {
+      "id": "coord6",
+      "organisationId": "org5",
+      "name": "Giulia Romano",
+      "role": "Volunteer Coordinator",
+      "email": "giulia@medvolunteers.example.org"
+    },
+    {
+      "id": "coord7",
+      "organisationId": "org6",
+      "name": "Marta Kowalska",
+      "role": "Entrepreneurship Mentor",
+      "email": "marta@youthinnovation.example.org"
+    },
+    {
+      "id": "coord8",
+      "organisationId": "org7",
+      "name": "Claire Dubois",
+      "role": "Inclusion Facilitator",
+      "email": "claire@inclusionforall.example.org"
+    },
+    {
+      "id": "coord9",
+      "organisationId": "org8",
+      "name": "Sophie Van Dijk",
+      "role": "Digital Skills Trainer",
+      "email": "sophie@futureskills.example.org"
+    },
+    {
+      "organisationId": "org7",
+      "name": "Ana",
+      "role": "Admin",
+      "email": "anamaria@gmail.com",
+      "id": "kW92MReKA2Y"
+    },
+    {
+      "organisationId": "org3",
+      "name": "Larisa",
+      "role": "Project Manager",
+      "email": "larsnf@gmail.com",
+      "id": "y56iFzuJOm4"
+    },
+    {
+      "organisationId": "org6",
+      "name": "Andrei",
+      "role": "teamManager",
+      "email": "andrei211@gmail.com",
+      "id": "7ivwiQRXe9g"
+    },
+    {
+      "organisationId": "org10",
+      "name": "Andrei",
+      "role": "Admin",
+      "email": "andrei",
+      "id": "NsugAOynaFA"
+    }
+  ]
+}
